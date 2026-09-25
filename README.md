@@ -2,8 +2,6 @@
 
 A computational structure-based drug discovery project investigating the inactive **DFG-out conformation of Polo-like kinase 1 (PLK1)** as a potential route toward selective Type-II kinase inhibitors.
 
-> **Capstone Project | Kassem Ali Rammal | 2026**
-
 ## Overview
 
 Polo-like kinase 1 (PLK1) is a serine/threonine kinase with an essential role in mitotic progression and is frequently overexpressed in multiple cancers. Most reported PLK1 inhibitors target the highly conserved ATP-binding site in the active DFG-in state, which can limit kinase selectivity.
@@ -230,38 +228,6 @@ The study supports several observations:
 | ADME prediction | SwissADME |
 | Scripting | Python |
 
-## Repository Structure
-
-The repository is intended to preserve the major structures, analyses, results, and documentation generated during the capstone project.
-
-```text
-.
-├── README.md
-├── report/
-│   └── Capstone_Report.pdf
-├── structures/
-│   ├── reference/
-│   ├── templates/
-│   └── PLK1_DFG-out/
-├── docking/
-│   ├── redocking/
-│   ├── type_I/
-│   └── type_II/
-├── pharmacophore/
-│   ├── apo2ph4/
-│   └── zincpharmer/
-├── screening/
-│   ├── initial_hits/
-│   └── filtered_candidates/
-├── results/
-│   ├── tables/
-│   └── figures/
-├── scripts/
-└── docs/
-```
-
-> The exact repository organization may evolve as the original capstone files are curated and added.
-
 ## Limitations
 
 The DFG-out structure investigated here is a **computational homology model**, not an experimentally determined PLK1 structure. Docking and pharmacophore screening also provide static approximations of molecular recognition and do not fully capture protein flexibility, solvent effects, or binding kinetics.
@@ -299,10 +265,3 @@ Capstone Project, 2026
 **Dr. Joseph Rebehmed**  
 Associate Professor of Bioinformatics
 
-## Disclaimer
-
-This repository documents an academic computational drug-discovery project. The identified molecules are **in silico candidates only** and have not been experimentally validated for PLK1 inhibition, selectivity, safety, or therapeutic efficacy.
-
-## Citation
-
-If you use material from this project, please cite the repository and capstone report. A formal citation can be added here if the project is archived with a persistent identifier such as a DOI.
